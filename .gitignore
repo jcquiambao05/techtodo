@@ -1,0 +1,17 @@
+# Local notes
+IDEA.md
+md_files/
+
+# Secrets and local data
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+
+# Build output
+/bin/
+/target/
+node_modules/
+dist/
