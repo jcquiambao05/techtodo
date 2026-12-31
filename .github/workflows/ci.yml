@@ -37,9 +37,5 @@ jobs:
       - name: Build
         run: make build
 
-      - name: Start the app and check it answers
-        run: |
-          ./bin/techtodo &
-          curl -fsS --retry 10 --retry-connrefused --retry-delay 1 \
-            http://127.0.0.1:7070/api/health
-          curl -fsS http://127.0.0.1:7070/ | grep -q '<title>TechTodo</title>'
+      - name: Start the app, answer, restart and check the answer is saved
+        run: ./scripts/smoke-test.sh

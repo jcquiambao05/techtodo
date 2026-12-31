@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { QuestionCard } from "./QuestionCard";
 
 type ServerStatus = "checking" | "running" | "unreachable";
 
@@ -20,6 +21,7 @@ export function App() {
       <h1>TechTodo</h1>
       <p>Learn the job by doing it.</p>
       <p role="status">Server: {status}</p>
+      <QuestionCard />
     </main>
   );
 }

@@ -9,3 +9,15 @@ main {
   margin: 4rem auto;
   padding: 0 1rem;
 }
+
+fieldset {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+}
+
+label {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}

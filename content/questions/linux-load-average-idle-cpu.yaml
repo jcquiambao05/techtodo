@@ -1,0 +1,27 @@
+id: linux-load-average-idle-cpu
+topic: linux
+roles: [sre, linux-administrator]
+level: beginner
+prompt: >-
+  A Linux server with 4 CPUs is slow. The load average is 12, but the CPUs are
+  mostly idle. What do you check first?
+choices:
+  - id: a
+    text: Add more CPUs, because a load of 12 is too much for 4 CPUs
+  - id: b
+    text: Look for processes in state D that are waiting for disk I/O
+  - id: c
+    text: Ignore it, because load average counts only processes that use the CPU
+  - id: d
+    text: Reboot the server to reset the load average
+answer: b
+explanation: >-
+  On Linux, load average counts jobs that are ready to run (state R) and jobs
+  that wait for disk I/O (state D). High load with idle CPUs points to waiting,
+  not to a lack of CPU. List the waiting processes with ps, then check the disk
+  or network storage they use.
+source_url: https://man7.org/linux/man-pages/man5/proc_loadavg.5.html
+licence: Original text. The source is linked, not copied.
+attribution: Linux man-pages, proc_loadavg(5)
+reviewed_by: ""
+reviewed_at: ""
